@@ -1,0 +1,1 @@
+To enable RDP connection from Linux VM in Azure, follow instructions here: https://learn.microsoft.com/en-us/azure/virtual-machines/linux/use-remote-desktop?tabs=azure-cli
